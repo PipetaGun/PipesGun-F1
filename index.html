@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0a0b">
+  <meta name="description" content="PipesGun F1: noticias, actualidad y análisis de Fórmula 1 en español.">
+  <title>PipesGun F1 — La actualidad de la Fórmula 1</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="PipesGun F1, inicio">
+      <span class="brand-mark">PG<span>F1</span></span>
+      <span class="brand-copy"><strong>PIPESGUN</strong><small>FÓRMULA 1 · NOTICIAS</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navegación principal">
+      <a class="active" href="#ultimas">NOTICIAS</a>
+      <a href="#actualidad">ACTUALIDAD</a>
+      <a href="#fuentes">FUENTES</a>
+    </nav>
+    <a class="youtube-link" id="youtubeLink" href="https://www.youtube.com/" target="_blank" rel="noopener">MI CANAL <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><i></i> EL PULSO DE LA FÓRMULA 1</div>
+        <h1>TODO LO QUE<br> PASA EN LA <em>F1.</em></h1>
+        <p>Noticias, movimientos del paddock y actualidad del campeonato. En español, al día y con las fuentes a la vista.</p>
+        <a class="hero-cta" href="#ultimas">LEER ÚLTIMAS NOTICIAS <span>→</span></a>
+      </div>
+      <div class="hero-art" aria-label="Gráfico abstracto inspirado en el automovilismo">
+        <div class="speed-lines"></div><div class="hero-number">01</div>
+        <div class="track-word">RACE<br>WEEK</div><div class="red-slash"></div>
+        <div class="hero-caption">RACING<br>NEVER STOPS</div>
+      </div>
+      <div class="hero-bottom"><span>INFORMACIÓN · ANÁLISIS · PADDOCK</span><span>BUENOS AIRES / ARGENTINA</span></div>
+    </section>
+
+    <section class="news-section" id="ultimas">
+      <div class="section-heading">
+        <div><div class="eyebrow"><i></i> EN DESARROLLO</div><h2>ÚLTIMAS <em>NOTICIAS</em></h2></div>
+        <div class="updated"><span class="pulse"></span><span id="updateStatus">CARGANDO ACTUALIDAD…</span></div>
+      </div>
+      <div class="filter-row">
+        <button class="filter active" data-filter="all">TODAS</button>
+        <button class="filter" data-filter="f1">FÓRMULA 1</button>
+        <button class="filter" data-filter="drivers">PILOTOS</button>
+        <button class="filter" data-filter="teams">EQUIPOS</button>
+      </div>
+      <div id="newsGrid" class="news-grid" aria-live="polite">
+        <div class="loading-card"><span class="loader"></span><p>Buscando las últimas noticias…</p></div>
+      </div>
+      <div class="feed-note">Los titulares y extractos se muestran como referencia informativa. Cada publicación enlaza con su medio original.</div>
+    </section>
+
+    <section class="briefing" id="actualidad">
+      <div class="briefing-label">PIPESGUN F1 <span>·</span> TU DOSIS DE MOTOR</div>
+      <div><h2>LA PASIÓN<br>NO TIENE <em>PAUSA.</em></h2><p>Seguí la conversación, descubrí las historias detrás de cada carrera y no te pierdas las novedades del paddock.</p></div>
+      <a id="youtubeCta" href="https://www.youtube.com/" target="_blank" rel="noopener" class="briefing-button">VISITAR CANAL DE YOUTUBE ↗</a>
+    </section>
+
+    <section class="sources-section" id="fuentes">
+      <div class="eyebrow"><i></i> TRANSPARENCIA EDITORIAL</div>
+      <h2>LAS FUENTES <em>IMPORTAN.</em></h2>
+      <p>En PipesGun F1 identificamos el medio que publica cada noticia y enlazamos siempre a la fuente original. Los resúmenes son informativos y no reemplazan la cobertura del medio.</p>
+      <div class="source-list">
+        <a href="https://www.formula1.com/" target="_blank" rel="noopener">FORMULA 1 <span>↗</span></a>
+        <a href="https://www.motorsport.com/f1/" target="_blank" rel="noopener">MOTORSPORT.COM <span>↗</span></a>
+        <a href="https://www.autosport.com/f1/" target="_blank" rel="noopener">AUTOSPORT <span>↗</span></a>
+        <a href="https://www.reuters.com/world/" target="_blank" rel="noopener">REUTERS <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="footer-brand" href="/">PIPESGUN <b>F1</b></a>
+    <span>© <span id="year"></span> PIPESGUN F1 · UN PROYECTO INDEPENDIENTE.</span>
+    <span>NO OFICIAL · NO AFILIADO A FORMULA 1</span>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>
